@@ -1,3 +1,2 @@
-# new project
-
-this project was created from local system
+# delta-demo
+This is a Demo for Git and GitHub class
